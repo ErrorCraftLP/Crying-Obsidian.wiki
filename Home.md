@@ -6,4 +6,14 @@ This is the (only) thing that the mod adds. It has the same hardness, resistance
 ### Crafting Recipe
 ![Recipe](https://github.com/ErrorCraftLP/Crying-Obsidian-Mod/blob/master/wiki/Crying-Obsidian-Crafting-Recipe.png)
 ***
+## The ``/cryingobsidian`` command
+This command prints the mod id of the mod, the name of the mod, the version of the mod, the mc version and the author of the mod into the chat.
+### Command aliases
+|   English aliases    |     German aliases      |
+| -------------------- | ----------------------- |
+| ``/cryingobsidian``  | ``/weinenderobsidian``  |
+| ``/cryingObsidian``  | ``/weinenderObsidian``  |
+| ``/crying_obsidian`` | ``/weinender_obsidian`` | 
+| ``/crying-obsidian`` | ``/weinender-obsidian`` |
+***
 If you want more information about the Sugar+ Mod, you can also look at my Website: [ErrorCraftLP.github.io](http://errorcraftlp.github.io/).
