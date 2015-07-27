@@ -16,17 +16,4 @@ This command prints the mod id of the mod, the name of the mod, the version of t
 | ``/crying_obsidian`` | ``/weinender_obsidian`` | 
 | ``/crying-obsidian`` | ``/weinender-obsidian`` |
 ***
-## The changelog
-* v1.0.2
-  * Some refactoring/cleanup
-  * Add player name to chat message
-  * Other small improvements
-* v1.0.1
-  * Localized chat message
-  * Add Version Checker integration
-  * Made the Crying Obsidian Block cheaper
-* v1.0.0
-  * Initial release
-
-***
-If you want more information about the Crying Obsidian Mod, you can also look at my [Website](http://errorcraftlp.github.io/).
+If you want more information about the Crying Obsidian Mod, you can also look at my [website](http://errorcraftlp.github.io/).
