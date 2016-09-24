@@ -10,5 +10,3 @@ It is like the normal Obsidian block, but it has a different texture and  **you 
 Works exactly like the Crying Obsdidian block, but it is an item so you don't have to place it to set your spawnpoint.
 ### Crafting Recipe
 TODO
-***
-If you want more information about the Crying Obsidian Mod, you can also look at my [website](http://errorcraftlp.github.io/) or at the readme of this GitHub repository.
