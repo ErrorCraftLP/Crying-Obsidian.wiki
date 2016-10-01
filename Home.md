@@ -9,4 +9,4 @@ It is like the normal Obsidian block, but it has a different texture and  **you 
 ## Crying Obsidian Item
 Works exactly like the Crying Obsdidian block, but it is an item so you don't have to place it to set your spawnpoint.
 ### Crafting Recipe
-TODO
+![Recipe](http://errorcraftlp.github.io/download/cryingobsidian/item_crafting_recipe.png)
